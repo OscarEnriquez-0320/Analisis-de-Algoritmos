@@ -1,0 +1,53 @@
+=== ESCENARIO 1: NORMAL (n=50, se requiere óptimo garantizado, 256 MB) ===
+Entrada: n=50, capacidad=361, requiere óptimo=sí, memoria máx=262144 KB.
+Métricas medidas:
+  - Backtracking con poda: 0.108 ms, 1.4 KB, valor 2104, calidad 1.0000
+  - Programacion dinamica: 0.291 ms, 73.3 KB, valor 2104, calidad 1.0000
+  - Voraz: 0.078 ms, 0.6 KB, valor 2095, calidad 0.9957 (heurística)
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+  * Descartada por optimalidad (R3): Voraz (calidad 0.9957, garantía óptima=no)
+RECOMENDACIÓN: Backtracking con poda. Cumple optimalidad garantizada (calidad 1.0000) y es la más rápida entre las candidatas (0.108 ms, 1.4 KB).
+
+=== ESCENARIO 2: PRIORIDAD VELOCIDAD (regla R4, n=1000, requiere óptimo=no, 256 MB) ===
+Entrada: n=1000, capacidad=7489, requiere óptimo=no, memoria máx=262144 KB.
+Métricas medidas:
+  - Backtracking con poda: 1.779 ms, 35.5 KB, valor 40888, calidad 1.0000
+  - Programacion dinamica: 39.577 ms, 29307.7 KB, valor 40888, calidad 1.0000
+  - Voraz: 1.369 ms, 21.8 KB, valor 40887, calidad 0.999976 (heurística)
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+RECOMENDACIÓN: Voraz. Prioriza velocidad cumpliendo calidad >= 0.95 (calidad 0.999976) y es la más rápida entre las candidatas (1.369 ms, 21.8 KB).
+
+=== ESCENARIO 3: LIMITE DE MEMORIA (n=1000, requiere óptimo=sí, memoria disponible 8 MB) ===
+Entrada: n=1000, capacidad=7489, requiere óptimo=sí, memoria máx=8192 KB.
+Métricas medidas:
+  - Backtracking con poda: 1.466 ms, 35.5 KB, valor 40888, calidad 1.0000
+  - Programacion dinamica: 33.679 ms, 29307.7 KB, valor 40888, calidad 1.0000
+  - Voraz: 0.912 ms, 22.5 KB, valor 40887, calidad 0.999976 (heurística)
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+  * Descartada por memoria: Programacion dinamica (29307.7 KB > 8192 KB)
+  * Descartada por optimalidad (R3): Voraz (calidad 0.999976, garantía óptima=no)
+RECOMENDACIÓN: Backtracking con poda. Cumple optimalidad garantizada (calidad 1.0000) y es la más rápida entre las candidatas (1.466 ms, 35.5 KB).
+
+=== ESCENARIO 4: SIN CANDIDATAS (regla R5, n=1000, memoria disponible 64 bytes) ===
+Entrada: n=1000, capacidad=7489, requiere óptimo=sí, memoria máx=64 bytes.
+Métricas medidas:
+  - Backtracking con poda: 1.866 ms, 35.5 KB, valor 40888, calidad 1.0000
+  - Programacion dinamica: 41.312 ms, 29307.7 KB, valor 40888, calidad 1.0000
+  - Voraz: 0.813 ms, 21.8 KB, valor 40887, calidad 0.999976 (heurística)
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+  * Descartada por memoria: Backtracking con poda (35.5 KB > 64 bytes)
+  * Descartada por memoria: Programacion dinamica (29307.7 KB > 64 bytes)
+  * Descartada por memoria: Voraz (21.8 KB > 64 bytes)
+RESULTADO: ninguna estrategia cumple las restricciones con los datos medidos.
+
+=== ESCENARIO 5: INVALIDO (peso negativo) ===
+ENTRADA INVALIDA: El peso del objeto 1 debe ser > 0.
+
+=== ESCENARIO 6: INVALIDO (pesos nulos) ===
+ENTRADA INVALIDA: Los arreglos de pesos y valores no pueden ser nulos.
+
+=== ESCENARIO 7: INVALIDO (longitudes distintas) ===
+ENTRADA INVALIDA: pesos y valores deben tener la misma longitud.
+
+=== ESCENARIO 8: INVALIDO (memoria disponible <= 0) ===
+ENTRADA INVALIDA: la memoria disponible debe ser > 0.

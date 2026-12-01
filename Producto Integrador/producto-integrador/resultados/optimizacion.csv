@@ -1,0 +1,21 @@
+n,capacidad,estrategia,tiempo_ms,memoria_kb,operaciones,valor,calidad,completo
+10,62,Backtracking (sin poda),0.0070,0.13,1238,388,1.0000,true
+10,62,Backtracking con poda,0.0051,0.39,18,388,1.0000,true
+10,62,Programacion dinamica,0.0067,3.08,630,388,1.0000,true
+10,62,Voraz,0.0054,0.16,10,388,1.0000,true
+15,108,Backtracking (sin poda),0.1764,0.13,37746,561,1.0000,true
+15,108,Backtracking con poda,0.0069,0.48,45,561,1.0000,true
+15,108,Programacion dinamica,0.0141,7.30,1635,561,1.0000,true
+15,108,Voraz,0.0047,0.19,15,561,1.0000,true
+20,146,Backtracking (sin poda),6.7071,0.14,1205496,799,1.0000,true
+20,146,Backtracking con poda,0.0093,0.57,39,799,1.0000,true
+20,146,Programacion dinamica,0.0875,12.67,2940,799,1.0000,true
+20,146,Voraz,0.0060,0.21,20,799,1.0000,true
+25,184,Backtracking (sin poda),184.8887,0.16,36485954,978,1.0000,true
+25,184,Backtracking con poda,0.0089,0.69,50,978,1.0000,true
+25,184,Programacion dinamica,0.0098,19.52,4625,978,1.0000,true
+25,184,Voraz,0.0092,0.24,25,978,1.0000,true
+30,224,Backtracking (sin poda),7799.9577,0.16,1241692647,1140,1.0000,true
+30,224,Backtracking con poda,0.0169,0.75,81,1140,1.0000,true
+30,224,Programacion dinamica,0.0267,28.10,6750,1140,1.0000,true
+30,224,Voraz,0.0124,0.26,30,1136,0.9965,true
