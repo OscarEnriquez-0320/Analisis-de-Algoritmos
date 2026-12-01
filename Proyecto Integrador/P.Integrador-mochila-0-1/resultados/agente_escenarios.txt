@@ -1,0 +1,39 @@
+=== ESCENARIO 1: NORMAL (n=50, se requiere óptimo, 256 MB) ===
+Entrada: n=50, capacidad=361, requiere óptimo=sí, memoria máx=262144 KB.
+Métricas medidas:
+  - Backtracking con poda: 4.695 ms, 32.1 KB, calidad 1.0000
+  - Programacion dinamica: 1.066 ms, 73.3 KB, calidad 1.0000
+  - Voraz: 1.048 ms, 9.5 KB, calidad 0.9957
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+RECOMENDACIÓN: Programacion dinamica. Cumple la calidad exigida (1.0000) y es la más rápida entre las candidatas (1.066 ms).
+
+=== ESCENARIO 2: LIMITE (n=1000, memoria disponible solo 8 MB) ===
+Entrada: n=1000, capacidad=7489, requiere óptimo=sí, memoria máx=8192 KB.
+Métricas medidas:
+  - Backtracking con poda: 3.868 ms, 35.5 KB, calidad 1.0000
+  - Programacion dinamica: 47.986 ms, 29307.7 KB, calidad 1.0000
+  - Voraz: 1.485 ms, 22.5 KB, calidad 1.0000
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+  * Descartada por memoria: Programacion dinamica (29307.7 KB)
+RECOMENDACIÓN: Backtracking con poda. Cumple la calidad exigida (1.0000) y es la más rápida entre las candidatas (3.868 ms).
+
+=== ESCENARIO 3: SIN CANDIDATAS (regla R5, memoria 64 bytes) ===
+Entrada: n=1000, capacidad=7489, requiere óptimo=sí, memoria máx=0 KB.
+Métricas medidas:
+  - Backtracking con poda: 3.226 ms, 35.5 KB, calidad 1.0000
+  - Programacion dinamica: 29.558 ms, 29307.7 KB, calidad 1.0000
+  - Voraz: 1.058 ms, 21.8 KB, calidad 1.0000
+  - Fuerza bruta no se ejecutó: n > 25 (crecimiento 2^n).
+  * Descartada por memoria: Backtracking con poda (35.5 KB)
+  * Descartada por memoria: Programacion dinamica (29307.7 KB)
+  * Descartada por memoria: Voraz (21.8 KB)
+RESULTADO: ninguna estrategia cumple las restricciones con los datos medidos.
+
+=== ESCENARIO 4: INVALIDO (peso negativo) ===
+ENTRADA INVALIDA: El peso del objeto 1 debe ser > 0.
+
+=== ESCENARIO 5: INVALIDO (pesos nulos) ===
+ENTRADA INVALIDA: Los arreglos de pesos y valores no pueden ser nulos.
+
+=== ESCENARIO 6: INVALIDO (longitudes distintas) ===
+ENTRADA INVALIDA: pesos y valores deben tener la misma longitud.
